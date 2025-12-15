@@ -29,7 +29,7 @@ const Home1Main = () => {
         <div id='page1' onMouseMove={function(dets){
                 mouseMoving(dets)
             }} className='h-screen p-5 bg-slate-50'>
-                <div id='page1-in' className='relative w-full h-full p-10 bg-[url("./mask.png")] bg-cover rounded-[40px] shadow-2xl shadow-gray-700'>
+                <div id='page1-in' className='relative w-full h-full p-10 bg-[url("https://ik.imagekit.io/vikram001/mask.png?updatedAt=1765712736953")] bg-cover rounded-[40px] shadow-2xl shadow-gray-700'>
                     <img className='h-28' src="./logo.png" alt="" />
                     
                     <TiltText tiltProp={tiltRef}/>
