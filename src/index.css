@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@font-face{
+  font-family:variant1;
+  src: url(./assets//ToastyMilk.ttf)
+}
+
+@font-face{
+  font-family:variant2;
+  src: url(./assets//SpellAsia.ttf)
+}
+
+@font-face{
+  font-family:variant3;
+  src: url(./assets//PackyGreat.ttf)
+}
+
+@font-face{
+  font-family:variant4;
+  src: url(./assets//Osaka.ttf)
+}
+
+@font-face{
+  font-family:variant5;
+  src: url(./assets//LEMONMILK-b.otf)
+}
+
+@font-face{
+  font-family:variant6;
+  src: url(./assets//BebasNeue.otf)
+}
+
+
+html,
+body{
+  height: 100%;
+  width: 100%;
+  background-color: #111 ;
+}
+
+#page1-in{
+  perspective: 1000px;
+  position: relative;
+}
+
+#tilt-div{
+  /* background-color: red; */
+  width: fit-content;
+}
+
+section2{
+  position: 3000px;
+  position: relative;
+
+}
+.rotateText{
+  transform-origin: "100% 70%";
+}
